@@ -48,11 +48,11 @@
       },
       {
         "package": "CoinbaseWalletSDK",
-        "repositoryURL": "https://github.com/MobileWalletProtocol/wallet-mobile-sdk",
+        "repositoryURL": "https://github.com/Hyperliquid-X/wallet-mobile-sdk",
         "state": {
-          "branch": null,
-          "revision": "4293df51d3500b8e876ca4bf0d7548adf097569a",
-          "version": "1.1.2"
+          "branch": "hyperliquidx",
+          "revision": "a4ad92d997cf0bcde1c92781c13772d4c3463fbd",
+          "version": null
         }
       },
       {
